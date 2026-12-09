@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "red-gown",
+    "alt": "Woman in a red sequined lace gown and matching head wrap against a teal painted backdrop"
+  },
+  {
+    "slug": "peach-rose",
+    "alt": "Woman in a peach tiered dress turning in a palm garden, holding a single red rose"
+  },
+  {
+    "slug": "sunset",
+    "alt": "Backlit portrait of a woman in a striped wrap and tasselled headwrap with the setting sun behind her"
+  },
+  {
+    "slug": "purple-cape",
+    "alt": "Woman in a purple lace dress and lilac organza cape leaning against a silver car"
+  },
+  {
+    "slug": "couple",
+    "alt": "Couple holding hands, she in a purple dress with a lilac cape, he in white traditional attire and a patterned cap"
+  },
+  {
+    "slug": "grey-lace",
+    "alt": "Woman in a grey lace dress and head wrap holding a toddler in pale blue, beside a black car"
+  },
+  {
+    "slug": "veil-bw",
+    "alt": "Black and white portrait of a woman under a sheer veil with her hands raised, in a floral skirt"
+  },
+  {
+    "slug": "green-corset-chair",
+    "alt": "Woman with closed eyes seated in a green corset dress, holding a light green tulle veil at her shoulder"
+  },
+  {
+    "slug": "green-corset-flare",
+    "alt": "Woman in a green corset dress and tulle veil looking away from the camera, with sunlight flaring above"
+  },
+  {
+    "slug": "copper-hood",
+    "alt": "Front portrait of a woman in a copper satin robe with a gold metallic hood"
+  },
+  {
+    "slug": "silver-earrings",
+    "alt": "Close portrait of a woman with a low bun and long silver tassel earrings, in a lilac floral top"
+  },
+  {
+    "slug": "navy-suit",
+    "alt": "Woman in a navy suit and pale blue hijab standing in a wooden corridor, looking away"
+  },
+  {
+    "slug": "blue-hijab",
+    "alt": "Woman in a royal blue hijab and abaya looking over her shoulder, holding a shopping bag",
+    "trim": { "left": 38, "right": 42, "top": 38, "bottom": 38 }
+  },
+  {
+    "slug": "green-print-ground",
+    "alt": "Woman in a green and teal printed outfit and matching head wrap, leaning on one arm on the ground with her chin on her hand",
+    "trim": { "left": 38, "right": 42, "top": 38, "bottom": 38 }
+  },
+  {
+    "slug": "orange-front-a",
+    "alt": "Smiling woman in an orange floral mesh top and brown head wrap against a warm backdrop"
+  },
+  {
+    "slug": "orange-front-b",
+    "alt": "Close portrait of a smiling woman in an orange floral top and brown head wrap against a warm backdrop"
+  },
+  {
+    "slug": "orange-turn",
+    "alt": "Smiling woman in an orange floral top and brown head wrap, arms folded, turning toward the camera"
+  }
+]
